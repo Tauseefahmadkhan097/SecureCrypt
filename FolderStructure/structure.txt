@@ -1,0 +1,43 @@
+SecureCrypt/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── assets/
+│   ├── icons/
+│   ├── images/
+│   └── logo/
+│
+├── core/
+│   ├── __init__.py
+│   ├── encrypt.py
+│   ├── decrypt.py
+│   ├── key_manager.py
+│   ├── integrity.py
+│   ├── logger.py
+│   └── utils.py
+│
+├── gui/
+│   ├── __init__.py
+│   ├── dashboard.py
+│   ├── encrypt_page.py
+│   ├── decrypt_page.py
+│   ├── history_page.py
+│   ├── settings_page.py
+│   └── widgets.py
+│
+├── database/
+│   └── history.db
+│
+├── logs/
+│
+├── encrypted/
+│
+├── decrypted/
+│
+├── keys/
+│
+└── tests/

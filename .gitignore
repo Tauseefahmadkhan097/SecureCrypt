@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+
+# Database
+database/*.db
+
+# Encryption Keys
+keys/*.key
+
+# Output Files
+encrypted/*
+decrypted/*
+
+# Build
+dist/
+build/
+
+# Windows
+Thumbs.db
